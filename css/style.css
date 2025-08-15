@@ -1,0 +1,364 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght@100..900&family=League+Spartan:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Outfit:wght@100..900&family=Overpass:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Work Sans", serif;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bodyGrey {
+  background-color: #434a59;
+  color: white;
+}
+.bodyGrey .wrapper .title .time .bacround .group .divayder {
+  background-color: #d03f2f;
+}
+.bodyGrey .wrapper .title .time .bacround .group .div:hover {
+  background-color: #da8379;
+}
+.bodyGrey .wrapper .input .inputs {
+  background-color: #181f33;
+  color: #fff;
+}
+.bodyGrey .wrapper .buttons {
+  background-color: #242d44;
+}
+.bodyGrey .wrapper .buttons button {
+  background-color: #eae3dc;
+  box-shadow: 0px -4px 0px 0px #b3a497 inset;
+  color: #434a59;
+}
+.bodyGrey .wrapper .buttons button:hover {
+  background-color: #fffffe;
+  box-shadow: 0px -4px 0px 0px #b3a497 inset;
+}
+.bodyGrey .wrapper .buttons .del {
+  background-color: #647198;
+  box-shadow: 0px -4px 0px 0px #414e73 inset;
+  color: #fff;
+}
+.bodyGrey .wrapper .buttons .del:hover {
+  background-color: #a2b2e1;
+  box-shadow: 0px -4px 0px 0px #414e73 inset;
+}
+.bodyGrey .wrapper .buttons .reset {
+  background-color: #647198;
+  color: #fff;
+  box-shadow: 0px -4px 0px 0px #414e73 inset;
+}
+.bodyGrey .wrapper .buttons .reset:hover {
+  background-color: #a2b2e1;
+  box-shadow: 0px -4px 0px 0px #414e73 inset;
+}
+.bodyGrey .wrapper .buttons .equality {
+  background-color: #d03f2f;
+  color: #fff;
+  box-shadow: 0px -4px 0px 0px #93261a inset;
+}
+.bodyGrey .wrapper .buttons .equality:hover {
+  background-color: #f96b5b;
+  box-shadow: 0px -4px 0px 0px #93261a inset;
+}
+
+.bodyWint {
+  background-color: #11051f;
+  color: #ffe53d;
+}
+.bodyWint .wrapper .title .time .bacround .group .divayder {
+  background-color: #05d8ca;
+}
+.bodyWint .wrapper .title .time .bacround .group .div:hover {
+  background-color: #bfd6d5;
+}
+.bodyWint .wrapper .input .inputs {
+  background-color: #1e0936;
+  color: #ffe53d;
+}
+.bodyWint .wrapper .buttons {
+  background-color: #1e0936;
+}
+.bodyWint .wrapper .buttons button {
+  background-color: #331c4d;
+  box-shadow: 0px -4px 0px 0px #881c9e inset;
+  color: #ffe53d;
+}
+.bodyWint .wrapper .buttons button:hover {
+  background-color: #6c34ac;
+  box-shadow: 0px -4px 0px 0px #881c9e inset;
+}
+.bodyWint .wrapper .buttons .del {
+  background-color: #56077c;
+  box-shadow: 0px -4px 0px 0px #881c9e inset;
+  color: white;
+}
+.bodyWint .wrapper .buttons .del:hover {
+  background-color: #8631af;
+  box-shadow: 0px -4px 0px 0px #be15f4 inset;
+}
+.bodyWint .wrapper .buttons .reset {
+  background-color: #56077c;
+  color: #ffffff;
+  box-shadow: 0px -4px 0px 0px #be15f4 inset;
+}
+.bodyWint .wrapper .buttons .reset:hover {
+  background-color: #8631af;
+  box-shadow: 0px -4px 0px 0px #be15f4 inset;
+}
+.bodyWint .wrapper .buttons .equality {
+  background-color: #00ded0;
+  color: #1a2327;
+  box-shadow: 0px -4px 0px 0px #6cf9f1 inset;
+}
+.bodyWint .wrapper .buttons .equality:hover {
+  background-color: #93fff8;
+  box-shadow: 0px -4px 0px 0px #6cf9f1 inset;
+}
+
+.bodyWhite {
+  background-color: #e4e4e4;
+  color: #36362c;
+}
+.bodyWhite .wrapper .title .time .bacround .group .divayder {
+  background-color: #d03f2f;
+}
+.bodyWhite .wrapper .title .time .bacround .group .div:hover {
+  background-color: #d3c3c1;
+}
+.bodyWhite .wrapper .input .inputs {
+  background-color: white;
+}
+.bodyWhite .wrapper .buttons {
+  background-color: #d2cdcd;
+}
+.bodyWhite .wrapper .buttons button {
+  background-color: #e5e4e1;
+  box-shadow: 0px -4px 0px 0px #a79e91 inset;
+  color: #36362c;
+}
+.bodyWhite .wrapper .buttons button:hover {
+  background-color: #ffffff;
+  box-shadow: 0px -4px 0px 0px #a79e91 inset;
+}
+.bodyWhite .wrapper .buttons .del {
+  background-color: #378187;
+  box-shadow: 0px -4px 0px 0px #1b6066 inset;
+  color: #fff;
+}
+.bodyWhite .wrapper .buttons .del:hover {
+  background-color: #62b5bc;
+  box-shadow: 0px -4px 0px 0px #1b6066 inset;
+}
+.bodyWhite .wrapper .buttons .reset {
+  background-color: #378187;
+  color: #fff;
+  box-shadow: 0px -4px 0px 0px #1b6066 inset;
+}
+.bodyWhite .wrapper .buttons .reset:hover {
+  background-color: #62b5bc;
+  box-shadow: 0px -4px 0px 0px #1b6066 inset;
+}
+.bodyWhite .wrapper .buttons .equality {
+  background-color: #c85402;
+  color: #fff;
+  box-shadow: 0px -4px 0px 0px #873901 inset;
+}
+.bodyWhite .wrapper .buttons .equality:hover {
+  background-color: #ff8a38;
+  box-shadow: 0px -4px 0px 0px #873901 inset;
+}
+
+.wrapper {
+  width: 100%;
+  margin-top: 50px;
+  margin-left: 5px;
+  margin-right: 5px;
+  max-width: 540px;
+  height: 708px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: auto;
+}
+.wrapper .title {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.wrapper .title h4 {
+  font-family: League Spartan;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 29.44px;
+  letter-spacing: -0.5333333611px;
+  text-align: center;
+  text-underline-position: from-font;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+}
+.wrapper .title .time {
+  width: 100%;
+  max-width: 139px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.wrapper .title .time p {
+  font-family: League Spartan;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 11.04px;
+  letter-spacing: 1px;
+  text-align: center;
+  text-underline-position: from-font;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+}
+.wrapper .title .time .bacround {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+.wrapper .title .time .bacround .num {
+  display: flex;
+  gap: 10px;
+}
+.wrapper .title .time .bacround .num p {
+  font-family: Spartan;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 13.44px;
+  text-align: center;
+  text-underline-position: from-font;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+}
+.wrapper .title .time .bacround .group {
+  width: 100%;
+  max-width: 71px;
+  height: 26px;
+  display: flex;
+  justify-content: space-around;
+  background-color: #242d44;
+  border-radius: 13px;
+  padding: 5px;
+}
+.wrapper .title .time .bacround .group div {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.wrapper .input {
+  margin-top: 32px;
+  width: 100%;
+  height: 128px;
+}
+.wrapper .input .inputs {
+  width: 100%;
+  height: 100%;
+  font-family: League Spartan;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 51.52px;
+  letter-spacing: -0.9333333373px;
+  text-align: right;
+  padding-top: 40px;
+  text-underline-position: from-font;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+  padding-right: 20px;
+  border-radius: 10px;
+  border: 0;
+  outline: 0;
+}
+.wrapper .buttons {
+  width: 100%;
+  height: 480px;
+  border-radius: 10px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 24px;
+}
+.wrapper .buttons .div {
+  width: 100%;
+  height: 480px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.wrapper .buttons .div button {
+  width: 100%;
+  max-width: 101px;
+  height: 64px;
+  cursor: pointer;
+  border-radius: 10px;
+  font-family: League Spartan;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 36.8px;
+  letter-spacing: -0.6666666865px;
+  text-align: center;
+  text-underline-position: from-font;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+  border: 0;
+  outline: 0;
+}
+.wrapper .buttons .div .reset {
+  width: 100%;
+  max-width: 227px;
+  font-size: 28px;
+}
+.wrapper .buttons .div .equality {
+  width: 100%;
+  max-width: 227px;
+}
+.wrapper .buttons .div .del {
+  font-size: 28px;
+}
+
+@media (max-width: 600px) {
+  .wrapper {
+    margin-top: 20px;
+    height: 80vh;
+  }
+  .wrapper .buttons {
+    height: 400px;
+    padding: 20px;
+  }
+  .wrapper .buttons .div button {
+    max-width: 60px;
+    height: 50px;
+  }
+}
+@media (max-width: 350px) {
+  .wrapper .input {
+    margin-top: 15px;
+  }
+  .wrapper .input .inputs {
+    padding-top: 20px;
+    font-size: 36px;
+  }
+  .wrapper .buttons {
+    padding: 10px;
+    height: 300px;
+  }
+  .wrapper .buttons .div {
+    gap: 5px;
+  }
+  .wrapper .buttons .div button {
+    height: 35px;
+    font-size: 26px;
+  }
+}/*# sourceMappingURL=style.css.map */
